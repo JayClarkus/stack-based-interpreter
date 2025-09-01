@@ -1,0 +1,36 @@
+
+# How to print
+PUSH HELLO
+PRINT
+PUSH WORLD
+PRINT
+
+# How to divide
+PUSH 128
+PUSH 2
+DIV
+PRINT
+
+# How to multiply
+PUSH 28
+PUSH 4
+MUL      
+PRINT
+
+# How to add
+PUSH 8
+PUSH 22
+ADD
+PRINT
+
+# How to subtract
+PUSH -90
+PUSH -3
+SUB
+PRINT
+
+# How to exponent
+PUSH 3
+PUSH 2
+POW
+PRINT
